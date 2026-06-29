@@ -1,0 +1,521 @@
+player_id,player_name,age,team,position,height_cm,weight_kg,stadium,tournament_stage,tournament_rating
+P00055,Rodri Fati,26,Spain,Goalkeeper,195,75,Hard Rock Stadium,Group Stage,5.8
+P00070,Ansu Le Normand,19,Spain,Midfielder,178,75,Hard Rock Stadium,Group Stage,5.5
+P00066,Gavi Ramos,18,Spain,Midfielder,177,72,Hard Rock Stadium,Group Stage,8.4
+P00073,Pedro Cubarsi,20,Spain,Forward,182,74,Hard Rock Stadium,Group Stage,6.7
+P00059,Alvaro Oyarzabal,23,Spain,Defender,191,81,Hard Rock Stadium,Group Stage,5.7
+P00072,Dani Gavi,21,Spain,Midfielder,181,78,Hard Rock Stadium,Group Stage,6.7
+P00058,Rodri Laporte,27,Spain,Defender,188,80,Hard Rock Stadium,Group Stage,7
+P00078,Ansu Fati,27,Spain,Forward,182,72,Hard Rock Stadium,Group Stage,6.8
+P00056,Pedro Torres,24,Spain,Defender,176,78,Hard Rock Stadium,Group Stage,6.7
+P00074,Gavi Le Normand,25,Spain,Forward,172,70,Hard Rock Stadium,Group Stage,5.7
+P00069,Ferran Cubarsi,24,Spain,Midfielder,181,81,Hard Rock Stadium,Group Stage,5.8
+P00071,Marco Mikel,18,Spain,Midfielder,183,70,Hard Rock Stadium,Group Stage,7.4
+P00076,Alvaro Gavi,28,Spain,Forward,183,75,Hard Rock Stadium,Group Stage,5.8
+P00067,Rodri Alonso,25,Spain,Midfielder,183,78,Hard Rock Stadium,Group Stage,6.6
+P00057,Gavi Asensio,22,Spain,Defender,187,76,Hard Rock Stadium,Group Stage,0
+P00062,Marco Carvajal,33,Spain,Defender,175,73,Hard Rock Stadium,Group Stage,0
+P00077,Ferran Morata,26,Spain,Forward,188,78,Hard Rock Stadium,Group Stage,0
+P00064,Aymeric Yamal,27,Spain,Defender,181,80,Hard Rock Stadium,Group Stage,0
+P00061,Ansu Alba,28,Spain,Defender,193,83,Hard Rock Stadium,Group Stage,0
+P00068,Alvaro Llorente,19,Spain,Midfielder,186,80,Hard Rock Stadium,Group Stage,0
+P00060,Ferran Pau,35,Spain,Defender,179,72,Hard Rock Stadium,Group Stage,0
+P00075,Rodri Mikel,25,Spain,Forward,173,73,Hard Rock Stadium,Group Stage,0
+P00063,Dani Garcia,28,Spain,Defender,183,80,Hard Rock Stadium,Group Stage,0
+P00065,Pedro Riquelme,24,Spain,Midfielder,171,67,Hard Rock Stadium,Group Stage,0
+P00053,Pedro Gavi,36,Spain,Goalkeeper,191,80,Hard Rock Stadium,Group Stage,0
+P00054,Gavi Morata,27,Spain,Goalkeeper,190,75,Hard Rock Stadium,Group Stage,0
+P00055,Lyle Mvala,38,South Africa,Goalkeeper,190,82,Hard Rock Stadium,Group Stage,6.6
+P00070,Sphephelo Mbatha,27,South Africa,Midfielder,178,76,Hard Rock Stadium,Group Stage,7.3
+P00066,Percy Mkhize,24,South Africa,Forward,187,75,Hard Rock Stadium,Group Stage,5.2
+P00073,Mothobi Xoki,25,South Africa,Midfielder,185,79,Hard Rock Stadium,Group Stage,6.6
+P00059,Lyle Makgopa,27,South Africa,Defender,181,72,Hard Rock Stadium,Group Stage,6
+P00072,Ronwen Mkhize,26,South Africa,Midfielder,183,74,Hard Rock Stadium,Group Stage,6.7
+P00058,Ronwen Mokoena,23,South Africa,Forward,169,69,Hard Rock Stadium,Group Stage,7.5
+P00078,Teboho Maela,24,South Africa,Defender,179,76,Hard Rock Stadium,Group Stage,6.2
+P00056,Themba Xoki,24,South Africa,Forward,178,75,Hard Rock Stadium,Group Stage,7.3
+P00074,Luther Maboe,22,South Africa,Defender,190,81,Hard Rock Stadium,Group Stage,6.8
+P00069,Teboho Billiat,26,South Africa,Midfielder,186,79,Hard Rock Stadium,Group Stage,5.7
+P00071,Teboho Zwane,26,South Africa,Forward,169,72,Hard Rock Stadium,Group Stage,5.8
+P00076,Percy Williams,25,South Africa,Defender,172,73,Hard Rock Stadium,Group Stage,5.5
+P00067,Themba Sithole,29,South Africa,Defender,184,77,Hard Rock Stadium,Group Stage,6.9
+P00057,Lyle Mothiba,19,South Africa,Midfielder,174,70,Hard Rock Stadium,Group Stage,0
+P00062,Evidence Zungu,34,South Africa,Defender,184,80,Hard Rock Stadium,Group Stage,0
+P00077,Percy Lorch,31,South Africa,Midfielder,183,76,Hard Rock Stadium,Group Stage,0
+P00064,Themba Mdantsane,22,South Africa,Midfielder,177,69,Hard Rock Stadium,Group Stage,0
+P00061,Lyle Mbatha,24,South Africa,Forward,171,72,Hard Rock Stadium,Group Stage,0
+P00068,Sphephelo Moseamedi,25,South Africa,Defender,173,70,Hard Rock Stadium,Group Stage,0
+P00060,Mothobi Mvala,29,South Africa,Forward,183,82,Hard Rock Stadium,Group Stage,0
+P00075,Mothobi Mokoena,33,South Africa,Defender,188,76,Hard Rock Stadium,Group Stage,0
+P00063,Ronwen Dolly,30,South Africa,Defender,183,76,Hard Rock Stadium,Group Stage,0
+P00065,Luther Zwane,25,South Africa,Midfielder,172,71,Hard Rock Stadium,Group Stage,0
+P00053,Themba Mokoena,26,South Africa,Goalkeeper,188,77,Hard Rock Stadium,Group Stage,0
+P00054,Percy Zwane,32,South Africa,Goalkeeper,187,81,Hard Rock Stadium,Group Stage,0
+P00626,Memphis van Dijk,31,Netherlands,Goalkeeper,190,83,Arrowhead Stadium,Group Stage,6.4
+P00635,Teun Gravenberch,18,Netherlands,Defender,179,74,Arrowhead Stadium,Group Stage,6.2
+P00650,Matthijs Wijndal,25,Netherlands,Midfielder,179,78,Arrowhead Stadium,Group Stage,6
+P00629,Memphis van de Ven,19,Netherlands,Midfielder,181,76,Arrowhead Stadium,Group Stage,6.3
+P00638,Denzel Malen,27,Netherlands,Defender,183,76,Arrowhead Stadium,Group Stage,7.4
+P00633,Memphis Simons,26,Netherlands,Defender,179,73,Arrowhead Stadium,Group Stage,7.4
+P00636,Memphis Zerrouki,25,Netherlands,Forward,166,71,Arrowhead Stadium,Group Stage,8.4
+P00632,Cody Dumfries,30,Netherlands,Defender,181,78,Arrowhead Stadium,Group Stage,6
+P00639,Daley Gakpo,26,Netherlands,Forward,185,76,Arrowhead Stadium,Group Stage,6.6
+P00630,Cody de Jong,25,Netherlands,Midfielder,184,84,Arrowhead Stadium,Group Stage,6.3
+P00642,Virgil van Dijk,29,Netherlands,Forward,177,72,Arrowhead Stadium,Group Stage,6.7
+P00648,Matthijs Timber,31,Netherlands,Defender,192,75,Arrowhead Stadium,Group Stage,6.4
+P00646,Daley Berghuis,26,Netherlands,Defender,187,75,Arrowhead Stadium,Group Stage,5.2
+P00647,Daley Frimpong,24,Netherlands,Midfielder,174,74,Arrowhead Stadium,Group Stage,6.6
+P00634,Xavi Veerman,29,Netherlands,Defender,189,76,Arrowhead Stadium,Group Stage,0
+P00637,Denzel Zerrouki,31,Netherlands,Midfielder,180,76,Arrowhead Stadium,Group Stage,0
+P00628,Frenkie de Ligt,25,Netherlands,Defender,191,84,Arrowhead Stadium,Group Stage,0
+P00641,Matthijs Blind,20,Netherlands,Forward,184,79,Arrowhead Stadium,Group Stage,0
+P00631,Cody Lang,23,Netherlands,Forward,190,83,Arrowhead Stadium,Group Stage,0
+P00640,Teun Gakpo,21,Netherlands,Midfielder,177,76,Arrowhead Stadium,Group Stage,0
+P00644,Virgil Lang,22,Netherlands,Midfielder,183,78,Arrowhead Stadium,Group Stage,0
+P00649,Virgil Weghorst,29,Netherlands,Defender,189,79,Arrowhead Stadium,Group Stage,0
+P00643,Frenkie Wijndal,30,Netherlands,Forward,172,72,Arrowhead Stadium,Group Stage,0
+P00645,Frenkie Ake,25,Netherlands,Midfielder,179,76,Arrowhead Stadium,Group Stage,0
+P00625,Frenkie Gakpo,29,Netherlands,Goalkeeper,188,82,Arrowhead Stadium,Group Stage,0
+P00627,Cody Blind,37,Netherlands,Goalkeeper,191,80,Arrowhead Stadium,Group Stage,0
+P00133,Achraf Saiss,30,Morocco,Goalkeeper,188,78,Gillette Stadium,Group Stage,5.1
+P00141,Romain Aboukhlal,18,Morocco,Midfielder,183,85,Gillette Stadium,Group Stage,7.4
+P00147,Noussair Chibi,22,Morocco,Midfielder,182,75,Gillette Stadium,Group Stage,5.8
+P00145,Yassine Dari,32,Morocco,Defender,181,74,Gillette Stadium,Group Stage,5.9
+P00140,Nayef Chibi,17,Morocco,Forward,168,70,Gillette Stadium,Group Stage,6.3
+P00136,Romain Mazraoui,33,Morocco,Defender,188,81,Gillette Stadium,Group Stage,6
+P00153,Romain Aguerd,29,Morocco,Forward,168,69,Gillette Stadium,Group Stage,7
+P00135,Hakim Aguerd,21,Morocco,Midfielder,182,78,Gillette Stadium,Group Stage,7.3
+P00154,Noussair El Khannouss,23,Morocco,Defender,180,74,Gillette Stadium,Group Stage,5.9
+P00144,Yassine Amrabat,31,Morocco,Forward,181,77,Gillette Stadium,Group Stage,6.4
+P00156,Hakim Ziyech,19,Morocco,Forward,188,81,Gillette Stadium,Group Stage,7.1
+P00138,Sofyan Saiss,32,Morocco,Forward,186,76,Gillette Stadium,Group Stage,5
+P00137,Sofyan Hakimi,27,Morocco,Defender,183,77,Gillette Stadium,Group Stage,5.6
+P00146,Yassine El Yamiq,19,Morocco,Midfielder,177,77,Gillette Stadium,Group Stage,6.2
+P00142,Sofyan Chair,28,Morocco,Midfielder,191,79,Gillette Stadium,Group Stage,5.9
+P00149,Selim Saiss,21,Morocco,Midfielder,186,82,Gillette Stadium,Group Stage,7.2
+P00134,Hakim Ezzalzouli,26,Morocco,Defender,184,73,Gillette Stadium,Group Stage,0
+P00155,Nayef Saibari,24,Morocco,Midfielder,175,70,Gillette Stadium,Group Stage,0
+P00152,Achraf El Yamiq,21,Morocco,Forward,181,72,Gillette Stadium,Group Stage,0
+P00150,Achraf Amellah,24,Morocco,Midfielder,186,77,Gillette Stadium,Group Stage,0
+P00148,Achraf Bounou,29,Morocco,Defender,190,79,Gillette Stadium,Group Stage,0
+P00139,Nayef Boufal,28,Morocco,Defender,183,76,Gillette Stadium,Group Stage,0
+P00151,Selim Benoun,24,Morocco,Defender,185,75,Gillette Stadium,Group Stage,0
+P00143,Azzedine Riad,24,Morocco,Defender,184,76,Gillette Stadium,Group Stage,0
+P00131,Romain Amrabat,26,Morocco,Goalkeeper,187,73,Gillette Stadium,Group Stage,0
+P00132,Nayef Ziyech,28,Morocco,Goalkeeper,189,78,Gillette Stadium,Group Stage,0
+P00105,Vinicius Martins,34,Brazil,Goalkeeper,186,84,Hard Rock Stadium,Group Stage,6.2
+P00116,Richarlison Junior,32,Brazil,Midfielder,182,76,Hard Rock Stadium,Group Stage,5.9
+P00115,Casemiro Martins,30,Brazil,Forward,178,73,Hard Rock Stadium,Group Stage,5.6
+P00111,Neymar Pereira,20,Brazil,Midfielder,183,75,Hard Rock Stadium,Group Stage,5.9
+P00119,Alisson Reis,29,Brazil,Midfielder,175,71,Hard Rock Stadium,Group Stage,4.6
+P00122,Gabriel Souza,30,Brazil,Midfielder,177,75,Hard Rock Stadium,Group Stage,7.1
+P00112,Casemiro Carvalho,29,Brazil,Midfielder,185,72,Hard Rock Stadium,Group Stage,5.6
+P00124,Marquinhos Santos,32,Brazil,Defender,192,74,Hard Rock Stadium,Group Stage,6.4
+P00129,Richarlison Ferreira,27,Brazil,Defender,185,73,Hard Rock Stadium,Group Stage,8.1
+P00125,Alisson Oliveira,30,Brazil,Defender,191,78,Hard Rock Stadium,Group Stage,6.6
+P00114,Rodrygo Costa,24,Brazil,Midfielder,181,72,Hard Rock Stadium,Group Stage,6.2
+P00123,Rodrygo Fabinho,28,Brazil,Defender,181,78,Hard Rock Stadium,Group Stage,6.8
+P00128,Bruno Lima,22,Brazil,Defender,185,77,Hard Rock Stadium,Group Stage,4.9
+P00109,Casemiro Alexandre,29,Brazil,Defender,184,79,Hard Rock Stadium,Group Stage,5.9
+P00120,Vinicius Guimaraes,20,Brazil,Defender,187,77,Hard Rock Stadium,Group Stage,0
+P00113,Rodrygo Reis,27,Brazil,Forward,169,74,Hard Rock Stadium,Group Stage,0
+P00118,Marquinhos Nunes,29,Brazil,Midfielder,185,83,Hard Rock Stadium,Group Stage,0
+P00117,Gabriel Junior,24,Brazil,Forward,181,76,Hard Rock Stadium,Group Stage,0
+P00108,Neymar Mendes,29,Brazil,Defender,187,76,Hard Rock Stadium,Group Stage,0
+P00121,Vinicius Moreira,30,Brazil,Midfielder,178,77,Hard Rock Stadium,Group Stage,0
+P00127,Marquinhos Paqueta,27,Brazil,Forward,177,75,Hard Rock Stadium,Group Stage,0
+P00130,Gabriel Alisson,31,Brazil,Defender,179,72,Hard Rock Stadium,Group Stage,0
+P00126,Neymar Carvalho,28,Brazil,Forward,183,72,Hard Rock Stadium,Group Stage,0
+P00110,Vinicius Nunes,23,Brazil,Forward,183,76,Hard Rock Stadium,Group Stage,0
+P00106,Neymar Junior,31,Brazil,Goalkeeper,193,85,Hard Rock Stadium,Group Stage,0
+P00107,Rodrygo Paqueta,38,Brazil,Goalkeeper,190,79,Hard Rock Stadium,Group Stage,0
+P00627,Mohammed Partey,24,Ghana,Goalkeeper,188,83,AT&T Stadium,Group Stage,6.7
+P00645,Alexander Abubakari,28,Ghana,Defender,185,77,AT&T Stadium,Group Stage,5.8
+P00635,Mohammed Sulemana,31,Ghana,Defender,183,82,AT&T Stadium,Group Stage,4.6
+P00634,Jordan Kasim,25,Ghana,Midfielder,183,83,AT&T Stadium,Group Stage,5.1
+P00640,Thomas Asante,24,Ghana,Forward,178,83,AT&T Stadium,Group Stage,4.8
+P00649,Jordan Baba,28,Ghana,Defender,180,70,AT&T Stadium,Group Stage,5.5
+P00632,Inaki Asante,28,Ghana,Midfielder,181,82,AT&T Stadium,Group Stage,7.5
+P00636,Kamaldeen Ayew,24,Ghana,Forward,184,74,AT&T Stadium,Group Stage,6.8
+P00647,Inaki Williams,24,Ghana,Forward,171,68,AT&T Stadium,Group Stage,6.2
+P00642,Daniel Partey,22,Ghana,Midfielder,182,75,AT&T Stadium,Group Stage,7.3
+P00646,Andre Partey,27,Ghana,Forward,174,69,AT&T Stadium,Group Stage,6.1
+P00629,Daniel Lens,27,Ghana,Defender,191,77,AT&T Stadium,Group Stage,5.5
+P00648,Jordan Issahaku,25,Ghana,Forward,179,84,AT&T Stadium,Group Stage,7.4
+P00650,Andre Kudus,23,Ghana,Defender,179,72,AT&T Stadium,Group Stage,6.5
+P00628,Osman Mensah,28,Ghana,Defender,192,74,AT&T Stadium,Group Stage,5.1
+P00641,Mohammed Attiogbe,22,Ghana,Forward,163,67,AT&T Stadium,Group Stage,7.2
+P00638,Andre Osabutey,30,Ghana,Midfielder,179,75,AT&T Stadium,Group Stage,0
+P00630,Thomas Rahman,28,Ghana,Midfielder,172,71,AT&T Stadium,Group Stage,0
+P00633,Kamaldeen Attiogbe,21,Ghana,Midfielder,166,70,AT&T Stadium,Group Stage,0
+P00643,Thomas Djiku,31,Ghana,Defender,181,77,AT&T Stadium,Group Stage,0
+P00637,Alexander Issahaku,31,Ghana,Midfielder,167,69,AT&T Stadium,Group Stage,0
+P00639,Kamaldeen Barnieh,37,Ghana,Defender,178,69,AT&T Stadium,Group Stage,0
+P00631,Mohammed Otoo,32,Ghana,Midfielder,178,75,AT&T Stadium,Group Stage,0
+P00644,Inaki Seidu,24,Ghana,Defender,179,78,AT&T Stadium,Group Stage,0
+P00626,Jordan Williams,23,Ghana,Goalkeeper,183,73,AT&T Stadium,Group Stage,0
+P00625,Thomas Ayew,28,Ghana,Goalkeeper,188,81,AT&T Stadium,Group Stage,0
+P01119,Luis Rodriguez,32,Colombia,Goalkeeper,192,85,SoFi Stadium,Group Stage,6
+P01126,Duvan Lerma,28,Colombia,Defender,177,71,SoFi Stadium,Group Stage,6.3
+P01141,Yerry Cantillo,22,Colombia,Midfielder,186,80,SoFi Stadium,Group Stage,5.5
+P01131,Luis Sanchez,22,Colombia,Defender,182,76,SoFi Stadium,Group Stage,6.7
+P01137,Luis Villa,32,Colombia,Forward,182,80,SoFi Stadium,Group Stage,6.1
+P01122,Juan Quintero,30,Colombia,Defender,187,81,SoFi Stadium,Group Stage,6.3
+P01138,Jefferson Chara,26,Colombia,Defender,172,74,SoFi Stadium,Group Stage,5.9
+P01143,David Lucumi,21,Colombia,Defender,180,75,SoFi Stadium,Group Stage,5.9
+P01140,James Morelos,23,Colombia,Midfielder,177,78,SoFi Stadium,Group Stage,7.3
+P01136,Duvan Tesillo,18,Colombia,Midfielder,177,68,SoFi Stadium,Group Stage,6.1
+P01134,Jefferson Rodriguez,23,Colombia,Midfielder,171,76,SoFi Stadium,Group Stage,6.4
+P01130,James Ospina,23,Colombia,Defender,187,81,SoFi Stadium,Group Stage,6
+P01133,Radamel Rios,30,Colombia,Midfielder,190,81,SoFi Stadium,Group Stage,7.9
+P01127,Juan Cuadrado,23,Colombia,Forward,190,78,SoFi Stadium,Group Stage,6.7
+P01129,Radamel Cuesta,29,Colombia,Defender,178,78,SoFi Stadium,Group Stage,0
+P01124,Yerry Barrios,22,Colombia,Defender,193,77,SoFi Stadium,Group Stage,0
+P01139,James Munoz,17,Colombia,Forward,183,75,SoFi Stadium,Group Stage,0
+P01132,Davinson Mina,22,Colombia,Forward,178,74,SoFi Stadium,Group Stage,0
+P01142,Duvan Rios,24,Colombia,Forward,188,80,SoFi Stadium,Group Stage,0
+P01135,Yerry Rodriguez,25,Colombia,Forward,181,75,SoFi Stadium,Group Stage,0
+P01128,Luis Sinisterra,31,Colombia,Midfielder,180,80,SoFi Stadium,Group Stage,0
+P01123,Juan Munoz,24,Colombia,Midfielder,181,75,SoFi Stadium,Group Stage,0
+P01125,Davinson Villa,24,Colombia,Midfielder,185,79,SoFi Stadium,Group Stage,0
+P01144,Davinson Borja,28,Colombia,Defender,190,81,SoFi Stadium,Group Stage,0
+P01120,Duvan Cuadrado,32,Colombia,Goalkeeper,191,83,SoFi Stadium,Group Stage,0
+P01121,James Mina,25,Colombia,Goalkeeper,180,77,SoFi Stadium,Group Stage,0
+P00859,Daichi Kubo,24,Japan,Goalkeeper,194,85,Estadio Azteca,Group Stage,5.8
+P00862,Junya Kamada,21,Japan,Forward,179,71,Estadio Azteca,Group Stage,5.4
+P00874,Takefusa Tanaka,18,Japan,Defender,187,78,Estadio Azteca,Group Stage,6.4
+P00863,Ao Mori,25,Japan,Defender,184,72,Estadio Azteca,Group Stage,6.4
+P00872,Kaoru Shiotani,29,Japan,Forward,169,70,Estadio Azteca,Group Stage,7.1
+P00879,Takefusa Nakano,29,Japan,Forward,171,70,Estadio Azteca,Group Stage,6.3
+P00873,Wataru Kubo,28,Japan,Forward,181,75,Estadio Azteca,Group Stage,5.7
+P00868,Junya Nakano,28,Japan,Midfielder,177,76,Estadio Azteca,Group Stage,7.1
+P00870,Kaoru Machida,29,Japan,Midfielder,184,71,Estadio Azteca,Group Stage,6.5
+P00877,Daichi Hashioka,32,Japan,Forward,185,79,Estadio Azteca,Group Stage,7.6
+P00881,Ayase Kubo,25,Japan,Midfielder,186,79,Estadio Azteca,Group Stage,7
+P00875,Ayase Suzuki,22,Japan,Defender,181,79,Estadio Azteca,Group Stage,4.9
+P00864,Ritsu Ito,24,Japan,Defender,183,81,Estadio Azteca,Group Stage,7.2
+P00867,Wataru Ueda,31,Japan,Midfielder,180,77,Estadio Azteca,Group Stage,5.8
+P00871,Ritsu Hashioka,28,Japan,Midfielder,179,74,Estadio Azteca,Group Stage,6.1
+P00878,Hiroki Ogawa,33,Japan,Defender,188,84,Estadio Azteca,Group Stage,8.1
+P00880,Junya Furuhashi,28,Japan,Defender,181,70,Estadio Azteca,Group Stage,0
+P00876,Ritsu Endo,28,Japan,Forward,186,79,Estadio Azteca,Group Stage,0
+P00865,Wataru Itakura,28,Japan,Defender,185,75,Estadio Azteca,Group Stage,0
+P00884,Kaoru Yoshida,28,Japan,Defender,192,75,Estadio Azteca,Group Stage,0
+P00883,Ao Shiotani,23,Japan,Midfielder,178,73,Estadio Azteca,Group Stage,0
+P00869,Daichi Asano,26,Japan,Midfielder,183,75,Estadio Azteca,Group Stage,0
+P00882,Daichi Doan,28,Japan,Defender,177,72,Estadio Azteca,Group Stage,0
+P00866,Takefusa Hatate,27,Japan,Midfielder,179,77,Estadio Azteca,Group Stage,0
+P00861,Takefusa Endo,29,Japan,Goalkeeper,189,80,Estadio Azteca,Group Stage,0
+P00860,Kaoru Kamada,33,Japan,Goalkeeper,191,80,Estadio Azteca,Group Stage,0
+P00807,Joshua Musiala,27,Germany,Goalkeeper,185,80,Estadio Azteca,Group Stage,6.5
+P00832,Joshua Fulle,29,Germany,Forward,176,72,Estadio Azteca,Group Stage,6.7
+P00811,Antonio Gnabry,21,Germany,Defender,179,76,Estadio Azteca,Group Stage,5.8
+P00816,Kai Can,24,Germany,Midfielder,174,75,Estadio Azteca,Group Stage,6.8
+P00829,Joshua Tah,23,Germany,Midfielder,176,73,Estadio Azteca,Group Stage,7
+P00828,Nico Volland,25,Germany,Midfielder,179,77,Estadio Azteca,Group Stage,5.8
+P00830,Leon Sule,25,Germany,Defender,186,72,Estadio Azteca,Group Stage,6.4
+P00824,Florian Brandt,31,Germany,Defender,183,75,Estadio Azteca,Group Stage,5.8
+P00821,Antonio Fulle,24,Germany,Midfielder,181,85,Estadio Azteca,Group Stage,6.4
+P00827,Timo Henrichs,27,Germany,Defender,186,81,Estadio Azteca,Group Stage,5.5
+P00826,Leon Gotze,34,Germany,Midfielder,169,70,Estadio Azteca,Group Stage,5.3
+P00817,Florian Musiala,22,Germany,Midfielder,175,72,Estadio Azteca,Group Stage,6.3
+P00814,Jamal Volland,25,Germany,Forward,175,73,Estadio Azteca,Group Stage,6.2
+P00822,Kai Musiala,32,Germany,Forward,176,72,Estadio Azteca,Group Stage,7.1
+P00823,Jamal Goretzka,28,Germany,Defender,183,74,Estadio Azteca,Group Stage,0
+P00818,Leroy Gotze,25,Germany,Forward,179,79,Estadio Azteca,Group Stage,0
+P00815,Joshua Rudiger,26,Germany,Defender,184,79,Estadio Azteca,Group Stage,0
+P00831,Leroy Klostermann,27,Germany,Midfielder,187,74,Estadio Azteca,Group Stage,0
+P00813,Jamal Koch,24,Germany,Midfielder,175,78,Estadio Azteca,Group Stage,0
+P00812,Nico Ginter,24,Germany,Defender,183,72,Estadio Azteca,Group Stage,0
+P00825,Antonio Havertz,28,Germany,Forward,177,75,Estadio Azteca,Group Stage,0
+P00819,Nico Schlotterbeck,30,Germany,Forward,191,79,Estadio Azteca,Group Stage,0
+P00810,Kai Neuer,21,Germany,Defender,180,72,Estadio Azteca,Group Stage,0
+P00820,Leroy Werner,29,Germany,Defender,184,79,Estadio Azteca,Group Stage,0
+P00808,Leroy Schlotterbeck,29,Germany,Goalkeeper,195,81,Estadio Azteca,Group Stage,0
+P00809,Jamal Havertz,23,Germany,Goalkeeper,192,81,Estadio Azteca,Group Stage,0
+P00027,Lionel Alvarez,32,Argentina,Goalkeeper,185,73,Lincoln Financial Field,Group Stage,6.7
+P00047,Nahuel Correa,25,Argentina,Defender,179,72,Lincoln Financial Field,Group Stage,5.8
+P00034,Nahuel Alvarez,33,Argentina,Midfielder,178,70,Lincoln Financial Field,Group Stage,5.5
+P00042,Emiliano Mac Allister,34,Argentina,Defender,184,77,Lincoln Financial Field,Group Stage,6.9
+P00039,Alexis Almada,32,Argentina,Defender,189,80,Lincoln Financial Field,Group Stage,6.8
+P00044,Leandro Balerdi,18,Argentina,Midfielder,175,75,Lincoln Financial Field,Group Stage,5.3
+P00036,Rodrigo Alvarez,26,Argentina,Forward,172,73,Lincoln Financial Field,Group Stage,7.4
+P00037,Emiliano Acuna,22,Argentina,Midfielder,174,72,Lincoln Financial Field,Group Stage,7.2
+P00043,Angel Di Maria,34,Argentina,Forward,173,72,Lincoln Financial Field,Group Stage,6.3
+P00038,Angel Gonzalez,19,Argentina,Defender,184,71,Lincoln Financial Field,Group Stage,6.6
+P00045,Angel Garay,25,Argentina,Midfielder,174,71,Lincoln Financial Field,Group Stage,6.8
+P00046,Lautaro De Paul,29,Argentina,Forward,189,78,Lincoln Financial Field,Group Stage,6.1
+P00048,Lionel Sosa,25,Argentina,Forward,177,71,Lincoln Financial Field,Group Stage,5
+P00050,Lautaro Tagliafico,25,Argentina,Defender,182,76,Lincoln Financial Field,Group Stage,5.3
+P00031,Lautaro Sosa,26,Argentina,Midfielder,175,78,Lincoln Financial Field,Group Stage,7.3
+P00049,Julian Paredes,25,Argentina,Defender,184,77,Lincoln Financial Field,Group Stage,0
+P00030,Rodrigo Lo Celso,26,Argentina,Defender,183,75,Lincoln Financial Field,Group Stage,0
+P00041,Leandro Pezzella,31,Argentina,Defender,189,76,Lincoln Financial Field,Group Stage,0
+P00040,Lionel Montiel,26,Argentina,Midfielder,173,76,Lincoln Financial Field,Group Stage,0
+P00035,Lionel Martinez,22,Argentina,Defender,175,76,Lincoln Financial Field,Group Stage,0
+P00051,Emiliano Balerdi,24,Argentina,Forward,182,75,Lincoln Financial Field,Group Stage,0
+P00052,Julian Garay,27,Argentina,Forward,186,81,Lincoln Financial Field,Group Stage,0
+P00033,Rodrigo Fernandez,23,Argentina,Midfielder,184,77,Lincoln Financial Field,Group Stage,0
+P00032,Julian Dybala,30,Argentina,Midfielder,187,77,Lincoln Financial Field,Group Stage,0
+P00029,Emiliano Di Maria,31,Argentina,Goalkeeper,185,75,Lincoln Financial Field,Group Stage,0
+P00028,Julian De Paul,25,Argentina,Goalkeeper,189,81,Lincoln Financial Field,Group Stage,0
+P00106,Mathew Mooy,25,Australia,Goalkeeper,191,83,Mercedes-Benz Stadium,Group Stage,5.5
+P00125,Mathew Boyle,26,Australia,Midfielder,167,73,Mercedes-Benz Stadium,Group Stage,5.3
+P00112,Aaron Goodwin,23,Australia,Defender,183,74,Mercedes-Benz Stadium,Group Stage,6.3
+P00118,Mathew Behich,24,Australia,Defender,185,77,Mercedes-Benz Stadium,Group Stage,6.4
+P00122,Harry King,25,Australia,Midfielder,186,76,Mercedes-Benz Stadium,Group Stage,6.1
+P00109,Craig Borges,23,Australia,Defender,182,76,Mercedes-Benz Stadium,Group Stage,6.6
+P00127,Keanu Duke,21,Australia,Forward,178,67,Mercedes-Benz Stadium,Group Stage,6.7
+P00115,Harry Mooy,22,Australia,Forward,190,78,Mercedes-Benz Stadium,Group Stage,7.2
+P00124,Awer Tilio,20,Australia,Defender,182,76,Mercedes-Benz Stadium,Group Stage,6.2
+P00117,Awer Vukovic,24,Australia,Midfielder,168,73,Mercedes-Benz Stadium,Group Stage,5.9
+P00111,Harry Leckie,32,Australia,Defender,191,80,Mercedes-Benz Stadium,Group Stage,7.2
+P00110,Keanu Wright,18,Australia,Midfielder,183,74,Mercedes-Benz Stadium,Group Stage,5.7
+P00119,Keanu McGree,31,Australia,Defender,179,66,Mercedes-Benz Stadium,Group Stage,5
+P00126,Jackson Vukovic,24,Australia,Forward,164,65,Mercedes-Benz Stadium,Group Stage,5.8
+P00113,Aaron Metcalfe,26,Australia,Midfielder,185,78,Mercedes-Benz Stadium,Group Stage,6.6
+P00129,Mat Cummins,25,Australia,Defender,176,76,Mercedes-Benz Stadium,Group Stage,6.5
+P00130,Mathew Jones,25,Australia,Forward,181,75,Mercedes-Benz Stadium,Group Stage,0
+P00116,Ajdin Rogic,23,Australia,Defender,179,76,Mercedes-Benz Stadium,Group Stage,0
+P00121,Ajdin Jones,27,Australia,Midfielder,179,79,Mercedes-Benz Stadium,Group Stage,0
+P00108,Jackson Baccus,32,Australia,Defender,196,84,Mercedes-Benz Stadium,Group Stage,0
+P00120,Jackson Kusini,29,Australia,Midfielder,180,75,Mercedes-Benz Stadium,Group Stage,0
+P00123,Ajdin Souttar,27,Australia,Forward,180,69,Mercedes-Benz Stadium,Group Stage,0
+P00114,Craig Mooy,32,Australia,Midfielder,183,85,Mercedes-Benz Stadium,Group Stage,0
+P00128,Aaron Wright,23,Australia,Forward,185,76,Mercedes-Benz Stadium,Group Stage,0
+P00107,Jackson Duke,23,Australia,Goalkeeper,188,81,Mercedes-Benz Stadium,Group Stage,0
+P00105,Aaron Souttar,28,Australia,Goalkeeper,182,77,Mercedes-Benz Stadium,Group Stage,0
+P00157,Bernardo Felix,27,Portugal,Goalkeeper,190,80,Estadio Akron,Group Stage,5.8
+P00161,Ruben Fernandes,35,Portugal,Midfielder,169,69,Estadio Akron,Group Stage,7.2
+P00173,Joao Neves,28,Portugal,Defender,178,74,Estadio Akron,Group Stage,4.9
+P00182,Diogo Semedo,23,Portugal,Defender,173,70,Estadio Akron,Group Stage,5.9
+P00180,Joao Taremi,21,Portugal,Midfielder,175,71,Estadio Akron,Group Stage,5.5
+P00178,Cristiano Eustaquio,23,Portugal,Forward,170,71,Estadio Akron,Group Stage,6.5
+P00165,Rafael Guedes,30,Portugal,Defender,177,77,Estadio Akron,Group Stage,7.1
+P00171,Pedro Pepe,26,Portugal,Midfielder,175,80,Estadio Akron,Group Stage,6.5
+P00163,Bruno Cancelo,25,Portugal,Defender,185,75,Estadio Akron,Group Stage,6.7
+P00167,Bernardo Conceicao,21,Portugal,Midfielder,179,76,Estadio Akron,Group Stage,6
+P00179,Bruno Vitinha,18,Portugal,Midfielder,180,80,Estadio Akron,Group Stage,6.2
+P00162,Pepe Carvalho,30,Portugal,Defender,185,78,Estadio Akron,Group Stage,7.4
+P00175,Ruben Inacio,18,Portugal,Defender,181,80,Estadio Akron,Group Stage,5.3
+P00170,Bernardo Pepe,27,Portugal,Forward,175,68,Estadio Akron,Group Stage,6.6
+P00177,Joao Felix,25,Portugal,Forward,175,67,Estadio Akron,Group Stage,0
+P00181,Bruno Taremi,23,Portugal,Forward,190,84,Estadio Akron,Group Stage,0
+P00164,Pedro Neto,25,Portugal,Defender,183,73,Estadio Akron,Group Stage,0
+P00160,Bernardo Santos,31,Portugal,Defender,186,80,Estadio Akron,Group Stage,0
+P00166,Rafael Antonio,25,Portugal,Midfielder,182,77,Estadio Akron,Group Stage,0
+P00172,Cristiano Palhinha,24,Portugal,Midfielder,176,75,Estadio Akron,Group Stage,0
+P00174,Rafael Fernandes,19,Portugal,Forward,188,74,Estadio Akron,Group Stage,0
+P00168,Cristiano Jota,29,Portugal,Defender,188,73,Estadio Akron,Group Stage,0
+P00176,Diogo Eustaquio,26,Portugal,Midfielder,179,73,Estadio Akron,Group Stage,0
+P00169,Diogo Leao,26,Portugal,Forward,169,71,Estadio Akron,Group Stage,0
+P00159,Bruno Leao,27,Portugal,Goalkeeper,187,78,Estadio Akron,Group Stage,0
+P00158,Cristiano Fernandes,33,Portugal,Goalkeeper,185,79,Estadio Akron,Group Stage,0
+P01198,Harry Bellingham,33,England,Goalkeeper,190,80,Hard Rock Stadium,Group Stage,7
+P01207,Harry Phillips,24,England,Midfielder,181,77,Hard Rock Stadium,Group Stage,5.9
+P01215,Marcus Rashford,31,England,Forward,174,68,Hard Rock Stadium,Group Stage,6.4
+P01206,Jack Toney,31,England,Defender,181,78,Hard Rock Stadium,Group Stage,5.6
+P01201,Harry Watkins,25,England,Forward,180,74,Hard Rock Stadium,Group Stage,5.4
+P01217,Bukayo Ramsdale,18,England,Midfielder,186,81,Hard Rock Stadium,Group Stage,7.7
+P01219,Harry Rice,18,England,Defender,183,75,Hard Rock Stadium,Group Stage,5.1
+P01205,Marcus Chilwell,32,England,Midfielder,181,74,Hard Rock Stadium,Group Stage,6.6
+P01212,John Palmer,32,England,Defender,186,76,Hard Rock Stadium,Group Stage,6
+P01204,Declan Trippier,27,England,Defender,192,83,Hard Rock Stadium,Group Stage,6.5
+P01200,Kyle Gallagher,28,England,Defender,191,79,Hard Rock Stadium,Group Stage,4
+P01213,Phil White,23,England,Forward,186,76,Hard Rock Stadium,Group Stage,7.4
+P01211,Jack White,35,England,Midfielder,174,82,Hard Rock Stadium,Group Stage,6
+P01202,Jude Chilwell,26,England,Forward,194,80,Hard Rock Stadium,Group Stage,6.8
+P01220,Bukayo Bellingham,26,England,Forward,185,72,Hard Rock Stadium,Group Stage,6.8
+P01209,Jude Grealish,23,England,Defender,181,68,Hard Rock Stadium,Group Stage,0
+P01222,Declan Saka,27,England,Forward,186,77,Hard Rock Stadium,Group Stage,0
+P01214,Jude Maddison,30,England,Midfielder,176,67,Hard Rock Stadium,Group Stage,0
+P01216,Declan Watkins,32,England,Midfielder,178,77,Hard Rock Stadium,Group Stage,0
+P01203,Bukayo Alexander-Arnold,20,England,Defender,186,76,Hard Rock Stadium,Group Stage,0
+P01210,John Bellingham,29,England,Midfielder,185,78,Hard Rock Stadium,Group Stage,0
+P01208,Marcus Mount,30,England,Defender,175,71,Hard Rock Stadium,Group Stage,0
+P01218,Phil Eze,33,England,Midfielder,171,68,Hard Rock Stadium,Group Stage,0
+P01221,Phil Walker,30,England,Defender,184,82,Hard Rock Stadium,Group Stage,0
+P01199,Jude Saka,33,England,Goalkeeper,192,78,Hard Rock Stadium,Group Stage,0
+P01197,Phil Rashford,34,England,Goalkeeper,197,78,Hard Rock Stadium,Group Stage,0
+P00081,Santiago Lozano,33,Mexico,Goalkeeper,188,78,Levi's Stadium,Group Stage,7.1
+P00098,Santiago Reyes,29,Mexico,Forward,174,69,Levi's Stadium,Group Stage,6.8
+P00087,Hirving Ochoa,26,Mexico,Defender,191,83,Levi's Stadium,Group Stage,6.5
+P00092,Jorge Cordova,32,Mexico,Defender,183,71,Levi's Stadium,Group Stage,7.3
+P00102,Diego Vega,28,Mexico,Defender,182,76,Levi's Stadium,Group Stage,5.6
+P00086,Jesus Gutierrez,30,Mexico,Defender,184,76,Levi's Stadium,Group Stage,6.1
+P00085,Hirving Pineda,22,Mexico,Midfielder,186,77,Levi's Stadium,Group Stage,4.7
+P00082,Guillermo Almada,32,Mexico,Defender,180,74,Levi's Stadium,Group Stage,5.7
+P00103,Jesus Alvarez,26,Mexico,Forward,173,65,Levi's Stadium,Group Stage,5.7
+P00104,Guillermo Torres,32,Mexico,Midfielder,174,72,Levi's Stadium,Group Stage,5.4
+P00101,Jesus Reyes,26,Mexico,Midfielder,186,78,Levi's Stadium,Group Stage,6.5
+P00088,Raul Torres,21,Mexico,Forward,181,77,Levi's Stadium,Group Stage,6.6
+P00096,Edson Lozano,30,Mexico,Forward,172,69,Levi's Stadium,Group Stage,5.3
+P00091,Raul Antuna,22,Mexico,Midfielder,172,66,Levi's Stadium,Group Stage,7.4
+P00090,Jorge Lozano,23,Mexico,Midfielder,173,75,Levi's Stadium,Group Stage,0
+P00089,Hirving Romo,21,Mexico,Forward,173,77,Levi's Stadium,Group Stage,0
+P00097,Edson Layun,23,Mexico,Defender,178,73,Levi's Stadium,Group Stage,0
+P00093,Santiago Araujo,26,Mexico,Midfielder,176,76,Levi's Stadium,Group Stage,0
+P00083,Diego Romo,30,Mexico,Midfielder,183,74,Levi's Stadium,Group Stage,0
+P00094,Diego Lainez,33,Mexico,Forward,179,75,Levi's Stadium,Group Stage,0
+P00084,Santiago Corona,26,Mexico,Defender,188,73,Levi's Stadium,Group Stage,0
+P00099,Hector Vasquez,23,Mexico,Defender,187,77,Levi's Stadium,Group Stage,0
+P00100,Raul Herrera,29,Mexico,Defender,192,79,Levi's Stadium,Group Stage,0
+P00095,Edson Martinez,19,Mexico,Midfielder,172,71,Levi's Stadium,Group Stage,0
+P00080,Raul Lainez,27,Mexico,Goalkeeper,191,87,Levi's Stadium,Group Stage,0
+P00079,Hirving Alvarez,36,Mexico,Goalkeeper,188,79,Levi's Stadium,Group Stage,0
+P00730,Granit Shaqiri,31,Switzerland,Goalkeeper,194,79,Gillette Stadium,Group Stage,5.8
+P00738,Granit Kobal,23,Switzerland,Forward,183,71,Gillette Stadium,Group Stage,7.1
+P00753,Haris Steiner,31,Switzerland,Defender,184,78,Gillette Stadium,Group Stage,7.1
+P00745,Fabian Pfannenstiel,21,Switzerland,Midfielder,188,82,Gillette Stadium,Group Stage,6.9
+P00734,Xherdan Mvogo,23,Switzerland,Forward,171,67,Gillette Stadium,Group Stage,6.9
+P00754,Yann Elvedi,28,Switzerland,Defender,180,74,Gillette Stadium,Group Stage,5.8
+P00747,Manuel Pfannenstiel,24,Switzerland,Forward,179,74,Gillette Stadium,Group Stage,6.3
+P00741,Fabian Ndoye,29,Switzerland,Defender,185,75,Gillette Stadium,Group Stage,6.1
+P00735,Stefan Okafor,28,Switzerland,Defender,188,77,Gillette Stadium,Group Stage,6.2
+P00742,Remo Shaqiri,29,Switzerland,Midfielder,183,77,Gillette Stadium,Group Stage,5.9
+P00739,Yann Shaqiri,22,Switzerland,Forward,173,73,Gillette Stadium,Group Stage,5.7
+P00746,Manuel Seferovic,21,Switzerland,Defender,185,77,Gillette Stadium,Group Stage,6.5
+P00732,Granit Zakaria,30,Switzerland,Midfielder,182,76,Gillette Stadium,Group Stage,6.1
+P00749,Stefan Zuber,17,Switzerland,Forward,184,79,Gillette Stadium,Group Stage,8
+P00751,Stefan Mvogo,18,Switzerland,Midfielder,180,76,Gillette Stadium,Group Stage,0
+P00733,Granit Rodriguez,28,Switzerland,Defender,183,76,Gillette Stadium,Group Stage,0
+P00752,Ricardo Kobal,22,Switzerland,Midfielder,180,78,Gillette Stadium,Group Stage,0
+P00743,Ricardo Sommer,30,Switzerland,Forward,177,72,Gillette Stadium,Group Stage,0
+P00740,Yann Blerim,32,Switzerland,Midfielder,189,85,Gillette Stadium,Group Stage,0
+P00737,Xherdan Fernandes,28,Switzerland,Defender,185,80,Gillette Stadium,Group Stage,0
+P00748,Ricardo Mbabu,32,Switzerland,Defender,181,78,Gillette Stadium,Group Stage,0
+P00744,Manuel Rieder,24,Switzerland,Midfielder,173,75,Gillette Stadium,Group Stage,0
+P00750,Remo Jashari,33,Switzerland,Defender,185,74,Gillette Stadium,Group Stage,0
+P00736,Xherdan Aebischer,30,Switzerland,Midfielder,182,75,Gillette Stadium,Group Stage,0
+P00729,Manuel Zuber,27,Switzerland,Goalkeeper,186,74,Gillette Stadium,Group Stage,0
+P00731,Xherdan Sommer,24,Switzerland,Goalkeeper,189,81,Gillette Stadium,Group Stage,0
+P00575,Marko Baumgartlinger,31,Austria,Goalkeeper,187,75,Hard Rock Stadium,Round of 32,6
+P00598,Maximilian Baumgartlinger,26,Austria,Forward,180,73,Hard Rock Stadium,Round of 32,4.5
+P00585,Konrad Posch,27,Austria,Defender,182,70,Hard Rock Stadium,Round of 32,6.4
+P00582,Stefan Muhl,25,Austria,Midfielder,182,75,Hard Rock Stadium,Round of 32,5.2
+P00587,Stefan Lainer,26,Austria,Forward,175,70,Hard Rock Stadium,Round of 32,6.9
+P00580,Konrad Bardi,27,Austria,Midfielder,175,70,Hard Rock Stadium,Round of 32,6.2
+P00576,Konrad Sabitzer,26,Austria,Forward,185,72,Hard Rock Stadium,Round of 32,5.1
+P00586,Florian Waldschmidt,22,Austria,Defender,180,72,Hard Rock Stadium,Round of 32,7.5
+P00596,David Ulmer,30,Austria,Midfielder,171,72,Hard Rock Stadium,Round of 32,6.4
+P00591,Marko Kick,29,Austria,Forward,173,70,Hard Rock Stadium,Round of 32,7.7
+P00583,Marko Gregoritsch,27,Austria,Defender,182,74,Hard Rock Stadium,Round of 32,5.1
+P00579,Maximilian Bavoli,24,Austria,Midfielder,172,70,Hard Rock Stadium,Round of 32,7.3
+P00581,Marcel Bavoli,28,Austria,Forward,184,79,Hard Rock Stadium,Round of 32,5.4
+P00592,Marcel Dembir,22,Austria,Midfielder,183,78,Hard Rock Stadium,Round of 32,6
+P00577,Florian Kick,33,Austria,Midfielder,185,78,Hard Rock Stadium,Round of 32,5.7
+P00588,Stefan Hinteregger,24,Austria,Defender,190,73,Hard Rock Stadium,Round of 32,0
+P00594,Philipp Friedl,24,Austria,Defender,188,81,Hard Rock Stadium,Round of 32,0
+P00578,Xaver Sabitzer,21,Austria,Midfielder,173,69,Hard Rock Stadium,Round of 32,0
+P00593,David Laimer,25,Austria,Defender,177,74,Hard Rock Stadium,Round of 32,0
+P00595,Xaver Kofler,34,Austria,Defender,182,79,Hard Rock Stadium,Round of 32,0
+P00589,David Muhl,18,Austria,Forward,178,75,Hard Rock Stadium,Round of 32,0
+P00590,Marcel Kalajdzic,33,Austria,Defender,191,78,Hard Rock Stadium,Round of 32,0
+P00584,Marko Borrmann,18,Austria,Midfielder,180,75,Hard Rock Stadium,Round of 32,0
+P00597,Maximilian Seiwald,35,Austria,Defender,178,78,Hard Rock Stadium,Round of 32,0
+P00573,Marcel Lainer,21,Austria,Goalkeeper,192,77,Hard Rock Stadium,Round of 32,0
+P00574,David Sabitzer,31,Austria,Goalkeeper,192,75,Hard Rock Stadium,Round of 32,0
+P00833,Kevin Lukaku,24,Belgium,Goalkeeper,200,80,Arrowhead Stadium,Group Stage,4.8
+P00848,Romelu Witsel,25,Belgium,Defender,174,71,Arrowhead Stadium,Group Stage,6.1
+P00839,Youri Saelemaekers,19,Belgium,Midfielder,176,76,Arrowhead Stadium,Group Stage,6
+P00854,Eden Lammens,20,Belgium,Forward,169,66,Arrowhead Stadium,Group Stage,5.9
+P00841,Leander Doku,28,Belgium,Defender,184,82,Arrowhead Stadium,Group Stage,5.5
+P00858,Youri Courtois,25,Belgium,Forward,172,71,Arrowhead Stadium,Group Stage,6.8
+P00837,Kevin Casteels,21,Belgium,Midfielder,176,75,Arrowhead Stadium,Group Stage,4.4
+P00843,Thibaut Lukaku,26,Belgium,Forward,185,76,Arrowhead Stadium,Group Stage,5.9
+P00842,Leander Vanheusden,24,Belgium,Midfielder,182,75,Arrowhead Stadium,Group Stage,6.1
+P00840,Kevin Tielemans,21,Belgium,Defender,185,79,Arrowhead Stadium,Group Stage,6.7
+P00855,Jason Theate,29,Belgium,Defender,191,79,Arrowhead Stadium,Group Stage,6.9
+P00849,Youri Chadli,26,Belgium,Defender,180,72,Arrowhead Stadium,Group Stage,6.1
+P00844,Eden Castagne,28,Belgium,Defender,186,76,Arrowhead Stadium,Group Stage,6
+P00846,Romelu Onana,20,Belgium,Midfielder,184,75,Arrowhead Stadium,Group Stage,8
+P00838,Axel Bakayoko,28,Belgium,Defender,187,76,Arrowhead Stadium,Group Stage,0
+P00845,Kevin Saelemaekers,32,Belgium,Forward,188,74,Arrowhead Stadium,Group Stage,0
+P00850,Axel Lammens,25,Belgium,Midfielder,184,78,Arrowhead Stadium,Group Stage,0
+P00856,Leander Dendoncker,24,Belgium,Forward,164,65,Arrowhead Stadium,Group Stage,0
+P00851,Thomas Lukaku,21,Belgium,Midfielder,180,76,Arrowhead Stadium,Group Stage,0
+P00857,Eden De Ketelaere,20,Belgium,Midfielder,177,73,Arrowhead Stadium,Group Stage,0
+P00853,Thibaut Faes,21,Belgium,Midfielder,171,72,Arrowhead Stadium,Group Stage,0
+P00836,Romelu Vanheusden,26,Belgium,Forward,171,74,Arrowhead Stadium,Group Stage,0
+P00847,Thibaut Vertonghen,36,Belgium,Defender,183,78,Arrowhead Stadium,Group Stage,0
+P00852,Thomas Openda,35,Belgium,Defender,189,79,Arrowhead Stadium,Group Stage,0
+P00834,Romelu Courtois,31,Belgium,Goalkeeper,191,82,Arrowhead Stadium,Group Stage,0
+P00835,Eden Dendoncker,33,Belgium,Goalkeeper,191,77,Arrowhead Stadium,Group Stage,0
+P00054,Jonathan Eustaquio,24,Canada,Goalkeeper,189,77,Arrowhead Stadium,Group Stage,6.2
+P00077,Cyle Borjan,28,Canada,Defender,180,76,Arrowhead Stadium,Group Stage,5.7
+P00061,Cyle Waterman,21,Canada,Midfielder,180,75,Arrowhead Stadium,Group Stage,5.9
+P00078,Liam Cornelius,29,Canada,Defender,191,79,Arrowhead Stadium,Group Stage,4.7
+P00076,Tajon Buchanan,26,Canada,Forward,178,71,Arrowhead Stadium,Group Stage,6.2
+P00072,Tajon Utoikamanu,32,Canada,Defender,183,81,Arrowhead Stadium,Group Stage,4.7
+P00074,Stephen Kennedy,28,Canada,Midfielder,182,70,Arrowhead Stadium,Group Stage,7.4
+P00062,Stephen David,27,Canada,Forward,175,76,Arrowhead Stadium,Group Stage,5.8
+P00056,Jonathan Cavallini,23,Canada,Midfielder,180,75,Arrowhead Stadium,Group Stage,6.1
+P00067,Liam David,29,Canada,Midfielder,173,75,Arrowhead Stadium,Group Stage,7
+P00066,Alistair Piette,29,Canada,Midfielder,183,76,Arrowhead Stadium,Group Stage,6.7
+P00057,Alphonso Johnston,24,Canada,Defender,184,75,Arrowhead Stadium,Group Stage,6.1
+P00068,Sam James,28,Canada,Midfielder,185,82,Arrowhead Stadium,Group Stage,6.9
+P00060,Alistair Eustaquio,26,Canada,Forward,184,80,Arrowhead Stadium,Group Stage,5.8
+P00073,Tajon Zator,26,Canada,Midfielder,176,72,Arrowhead Stadium,Group Stage,6
+P00070,Jonathan Adekugbe,25,Canada,Defender,183,75,Arrowhead Stadium,Group Stage,7.1
+P00069,Stephen Miller,24,Canada,Defender,181,73,Arrowhead Stadium,Group Stage,0
+P00063,Sam Hoilett,28,Canada,Defender,189,76,Arrowhead Stadium,Group Stage,0
+P00075,Alphonso Wotherspoon,30,Canada,Midfielder,181,78,Arrowhead Stadium,Group Stage,0
+P00071,Cyle James,28,Canada,Forward,174,71,Arrowhead Stadium,Group Stage,0
+P00059,Alistair Fraser,28,Canada,Defender,172,74,Arrowhead Stadium,Group Stage,0
+P00058,Alphonso Piette,20,Canada,Forward,171,66,Arrowhead Stadium,Group Stage,0
+P00065,Richie Bomba,22,Canada,Defender,172,72,Arrowhead Stadium,Group Stage,0
+P00064,Jonathan Zator,24,Canada,Forward,183,72,Arrowhead Stadium,Group Stage,0
+P00053,Cyle Buchanan,25,Canada,Goalkeeper,198,83,Arrowhead Stadium,Group Stage,0
+P00055,Alphonso David,28,Canada,Goalkeeper,183,74,Arrowhead Stadium,Group Stage,0
+P00105,Trezeguet Trezeguet,29,Egypt,Goalkeeper,190,79,Lincoln Financial Field,Group Stage,6.2
+P00108,Ahmed El-Sayed,23,Egypt,Midfielder,181,75,Lincoln Financial Field,Group Stage,5.1
+P00122,Mahmoud Ibrahim,24,Egypt,Midfielder,176,74,Lincoln Financial Field,Group Stage,5.2
+P00109,Mohamed Gomaa,28,Egypt,Forward,171,74,Lincoln Financial Field,Group Stage,5.7
+P00124,Ahmed Abdallah,26,Egypt,Defender,191,79,Lincoln Financial Field,Group Stage,7
+P00130,Ahmed Marmoush,23,Egypt,Forward,178,71,Lincoln Financial Field,Group Stage,6.7
+P00110,Mohamed Hassan,21,Egypt,Defender,180,75,Lincoln Financial Field,Group Stage,6.1
+P00126,Mohamed Trezeguet,31,Egypt,Forward,172,76,Lincoln Financial Field,Group Stage,6.3
+P00129,Mohamed Elneny,28,Egypt,Defender,187,82,Lincoln Financial Field,Group Stage,7
+P00120,Mahmoud Soliman,24,Egypt,Defender,178,76,Lincoln Financial Field,Group Stage,5.7
+P00127,Omar Koka,28,Egypt,Midfielder,181,76,Lincoln Financial Field,Group Stage,6.3
+P00115,Omar Elsaid,26,Egypt,Defender,186,73,Lincoln Financial Field,Group Stage,6.4
+P00117,Mohamed Wahbi,22,Egypt,Midfielder,186,75,Lincoln Financial Field,Group Stage,6
+P00119,Omar Wahbi,28,Egypt,Forward,173,69,Lincoln Financial Field,Group Stage,6.3
+P00123,Mostafa Attia,23,Egypt,Defender,191,77,Lincoln Financial Field,Group Stage,6.7
+P00116,Mostafa Hegazi,18,Egypt,Forward,173,73,Lincoln Financial Field,Group Stage,5.6
+P00118,Trezeguet Ibrahim,25,Egypt,Forward,177,67,Lincoln Financial Field,Group Stage,0
+P00112,Trezeguet Said,33,Egypt,Midfielder,181,77,Lincoln Financial Field,Group Stage,0
+P00114,Mohamed Hamdi,24,Egypt,Midfielder,182,71,Lincoln Financial Field,Group Stage,0
+P00128,Mostafa Gomaa,29,Egypt,Midfielder,186,79,Lincoln Financial Field,Group Stage,0
+P00121,Amr Afsha,25,Egypt,Defender,179,72,Lincoln Financial Field,Group Stage,0
+P00111,Amr Marmoush,24,Egypt,Midfielder,180,73,Lincoln Financial Field,Group Stage,0
+P00113,Trezeguet Ashour,25,Egypt,Defender,181,79,Lincoln Financial Field,Group Stage,0
+P00125,Abdallah El-Shenawy,28,Egypt,Defender,193,82,Lincoln Financial Field,Group Stage,0
+P00106,Mohamed Marmoush,27,Egypt,Goalkeeper,195,78,Lincoln Financial Field,Group Stage,0
+P00107,Omar Hegazi,26,Egypt,Goalkeeper,188,75,Lincoln Financial Field,Group Stage,0
+P00730,Ousmane Hernandez,24,France,Goalkeeper,191,77,Gillette Stadium,Semi Finals,6.5
+P00739,Ousmane Upamecano,25,France,Defender,185,74,Gillette Stadium,Semi Finals,5.3
+P00736,Aurelien Rabiot,25,France,Defender,184,76,Gillette Stadium,Semi Finals,6.7
+P00734,Randal Diarra,26,France,Defender,189,80,Gillette Stadium,Semi Finals,6.1
+P00754,Lucas Todibo,31,France,Midfielder,184,69,Gillette Stadium,Semi Finals,6.9
+P00732,Olivier Badiashile,24,France,Defender,185,73,Gillette Stadium,Semi Finals,6.7
+P00733,Lucas Pavard,23,France,Defender,183,81,Gillette Stadium,Semi Finals,5
+P00749,Theo Varane,29,France,Defender,188,81,Gillette Stadium,Semi Finals,6.1
+P00737,Antoine Kounde,24,France,Defender,188,79,Gillette Stadium,Semi Finals,7.7
+P00742,Theo Mukiele,18,France,Midfielder,178,74,Gillette Stadium,Semi Finals,7.2
+P00745,Ousmane Todibo,24,France,Forward,182,79,Gillette Stadium,Semi Finals,6.9
+P00747,Kylian Olise,22,France,Forward,175,73,Gillette Stadium,Semi Finals,5.8
+P00746,Ousmane Konate,22,France,Midfielder,177,76,Gillette Stadium,Semi Finals,5.8
+P00753,Aurelien Griezmann,26,France,Forward,182,75,Gillette Stadium,Semi Finals,7.2
+P00741,Kylian Camavinga,27,France,Defender,183,80,Gillette Stadium,Semi Finals,0
+P00740,Eduardo Tchouameni,28,France,Forward,186,78,Gillette Stadium,Semi Finals,0
+P00752,Theo Hernandez,33,France,Forward,181,72,Gillette Stadium,Semi Finals,0
+P00743,Antoine Saliba,28,France,Midfielder,184,78,Gillette Stadium,Semi Finals,0
+P00744,Kylian Maignan,27,France,Midfielder,173,68,Gillette Stadium,Semi Finals,0
+P00750,Eduardo Olise,22,France,Midfielder,174,71,Gillette Stadium,Semi Finals,0
+P00735,Eduardo Sissoko,22,France,Defender,176,76,Gillette Stadium,Semi Finals,0
+P00751,Antoine Mukiele,23,France,Forward,185,78,Gillette Stadium,Semi Finals,0
+P00748,Aurelien Thuram,27,France,Midfielder,180,75,Gillette Stadium,Semi Finals,0
+P00738,Randal Griezmann,20,France,Midfielder,175,73,Gillette Stadium,Semi Finals,0
+P00731,Antoine Tchouameni,29,France,Goalkeeper,190,84,Gillette Stadium,Semi Finals,0
+P00729,Kylian Griezmann,24,France,Goalkeeper,191,81,Gillette Stadium,Semi Finals,0
